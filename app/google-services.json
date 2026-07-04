@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "256911263300",
+    "project_id": "pcdivisas",
+    "storage_bucket": "pcdivisas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256911263300:android:32e77e2cf2e9a69d3c9e11",
+        "android_client_info": {
+          "package_name": "com.example.pc02pillco23101244"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsT2BOMr2j73UeE17hM8oYqucHODxt6OE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
